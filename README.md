@@ -1,23 +1,18 @@
 # Purvansh Arora
-**Machine Learning Engineer | High-Performance ML & Scalable MLOps**
 
-Currently pursuing an MS in Computer Engineering at NYU. 
+Machine learning engineer with 3+ years in production computer vision and MLOps. MS in Computer Engineering at NYU, graduating May 2027.
 
-Previously, I spent ~3 years as an SDE III at Cashify building and deploying CV models for in-store device grading. I owned segmentation and classification models running across 200+ retail stores, serving 10M+ inference requests on 500K+ images. 
+At Cashify I owned five segmentation and classification models running in 200+ retail stores, serving 10M+ inference requests on 500K+ device images. Most of my time went into the unglamorous half of ML: dataset curation, retraining pipelines, and keeping models reliable in production. The pipeline I built cut the model development cycle from two weeks to one or two days.
 
-Most of my time went into the unglamorous half of ML: dataset curation, automated retraining pipelines, and getting models to actually behave reliably in production. Right now, I'm highly focused on hardware-level model optimization and building robust ML infrastructure.
+At NYU I am a teaching assistant for High Performance ML and Intro to ML.
 
-### Core Competencies
+## Selected work
 
-* **High-Performance ML:** CUDA, Triton, FlashAttention-2, Token Merging, Distributed Training
-* **MLOps & Infrastructure:** Kubernetes, Apache Airflow, MLflow, Docker, AWS (Lambda, S3, ECR, CloudWatch)
-* **Computer Vision:** PyTorch, OpenCV, Segmentation, Classification
-* **Languages:** Python, C, SQL
+- **[Teaching a 0.5B language model arithmetic](https://github.com/purvansh17/dl-fa26-lora-challenge)** (with Ricardo Diaz): LoRA and GRPO took Qwen2.5-0.5B from 46.3% to 99.3% on validation with under 1M trainable parameters. The write-up covers 28 seeds and shows where GRPO stopped helping.
+- **[Library Claim Agent](https://github.com/purvansh17/library-claim-agent)**: a voice-guided camera agent that reads book spines with Gemini, checks each title against Open Library, and sends uncertain items to a review queue. Every model call is traced and can be replayed.
+- **[ChatSentry](https://github.com/purvansh17/Zulip-Moderation-AI-Bot)** (team project): AI moderation for a Zulip community on Kubernetes. I worked on the inference service and wrote the monitor that promotes new models and rolls back on drift.
+- **[Token Merging and FlashAttention](https://github.com/purvansh17/ToMe-Flash)** (team project): FlashAttention-2 alone made ViT inference 59% faster with no measurable accuracy loss. Adding Token Merging on top made it slower.
 
-### Featured Work
-* **[Accelerating ViTs]:** Implemented Token Merging (ToMe) and FlashAttention-2 custom kernels for ViT-B/16, achieving ~1.6x speedup and ~38% memory reduction on ImageNet inference.
-* **[Zulip AI Moderation]:** Designed an end-to-end CI/CD/CT pipeline for model deployment with automated drift detection and rollback using Airflow, MLflow, and Prometheus.
+## Contact
 
-### Contact Information
-* **Email:** purvansharora@gmail.com
-* **LinkedIn:** [Purvansh Arora](https://linkedin.com/in/purvansharora)
+[LinkedIn](https://linkedin.com/in/purvansharora) · purvansharora@gmail.com
