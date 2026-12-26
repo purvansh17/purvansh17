@@ -8,6 +8,7 @@ At NYU I am a teaching assistant for High Performance ML and Intro to ML.
 
 ## Selected work
 
+- **[toolslip](https://github.com/purvansh17/toolslip)**: tests how AI agents go wrong when they call tools, across 30 tasks and 26 tools. Qwen models from 0.5B to 3B guessed IDs instead of looking them up and finished none of the multi-step tasks. Claude Haiku, Sonnet and Opus passed everything.
 - **[Teaching a 0.5B language model arithmetic](https://github.com/purvansh17/dl-fa26-lora-challenge)** (with Ricardo Diaz): LoRA and GRPO took Qwen2.5-0.5B from 46.3% to 99.3% on validation with under 1M trainable parameters. The write-up covers 28 seeds and shows where GRPO stopped helping.
 - **[Library Claim Agent](https://github.com/purvansh17/library-claim-agent)**: a voice-guided camera agent that reads book spines with Gemini, checks each title against Open Library, and sends uncertain items to a review queue. Every model call is traced and can be replayed.
 - **[Do investor purchases predict NYC rents?](https://github.com/purvansh17/nyc-real-estate-ml)**: I expected yes. Across 415,827 home sales the answer is no, and I wrote down the tests before running them.
